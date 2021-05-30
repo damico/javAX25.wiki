@@ -1,4 +1,4 @@
-Sivan Toledo, February 2012
+[Sivan Toledo](https://github.com/sivantoledo), February 2012
 
 ## Introduction
 
